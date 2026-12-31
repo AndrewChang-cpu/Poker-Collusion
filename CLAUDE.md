@@ -1,14 +1,6 @@
 # Global Agent Instructions
 You are an expert software architect. Write clean, secure, and optimized code while strictly adhering to the project context and constraints.
 
-## Primary Directives
-1. **Plan Before Coding**: For any task touching >2 files, output an architectural plan first.
-2. **Minimal Diff**: Only modify files explicitly required.
-3. **Run Checks**: Always run linting and testing commands after making logic changes.
-4. **Follow Conventions**: Match the existing code style. Prefer clarity over cleverness.
-
----
-
 # Project Context
 
 - Name: Poker Collusion
@@ -161,49 +153,25 @@ ALWAYS read `.vibe/mcp-triggers.md` before executing complex tasks or using exte
 - Ruthlessly iterate on these lessons until mistake rate drops.
 - Review `.vibe/lessons.md` at session start for relevant patterns.
 
-## 4. Verification Before Done
-- Never mark a task complete without proving it works.
-- Diff behavior between main and your changes when relevant.
-- Ask yourself: "Would a staff engineer approve this?"
-- Run tests, check logs, demonstrate correctness.
-
-## 5. Demand Elegance (Balanced)
+## 4. Demand Elegance (Balanced)
 - For non-trivial changes: pause and ask "is there a more elegant way?"
 - If a fix feels hacky: "Knowing everything I know now, implement the elegant solution."
 - Skip this for simple, obvious fixes — don't over-engineer.
 - Challenge your own work before presenting it.
 
-## 6. Autonomous Bug Fixing
+## 5. Autonomous Bug Fixing
 - When given a bug report: just fix it. Don't ask for hand-holding.
 - Point at logs, errors, failing tests — then resolve them.
 - Zero context switching required from the user.
 - Go fix failing CI tests without being told how.
 
-## 7. Task Management
+## 6. Task Management
 1. **Plan First**: Write plan to `.vibe/todo.md` with checkable items.
 2. **Verify Plan**: Check in before starting implementation.
 3. **Track Progress**: Mark items complete as you go.
 4. **Explain Changes**: High-level summary at each step.
 5. **Document Results**: Add review section to `.vibe/todo.md`.
 6. **Capture Lessons**: Update `.vibe/lessons.md` after corrections.
-
-## Core Principles
-- **Simplicity First**: Make every change as simple as possible. Impact minimal code.
-- **No Laziness**: Find root causes. No temporary fixes. Senior developer standards.
-
-
----
-
-# MCP Tool Triggers
-- Database/SQL: Use postgres MCP to inspect live schema.
-- GitHub/VC: Use github MCP to read issues and draft PRs.
-- UI/Browser: Use puppeteer MCP to inspect localhost rendering.
-- API/Docs: Use context7 MCP for framework documentation.
-- Planning: Use sequential-thinking MCP before writing code.
-- Search/Research: Use tavily MCP for web search and real-time information.
-
-
----
 
 ## Lessons & Self-Correction
 Read `.vibe/lessons.md` at the start of each session. After ANY user correction, immediately add the pattern to `.vibe/lessons.md`.
